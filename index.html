@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tesht.js - The Minimalist JavaScript Test Runner</title>
+    <meta name="description"
+        content="A fast, minimal, zero-config JavaScript test runner. Zero dependencies. Instant startup. Beautiful output.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <img src="tesht.png" alt="tesht.js" class="logo">
+            <h1>The Minimalist JavaScript Test Runner</h1>
+            <p class="tagline">Zero config. Zero dependencies. Blazing fast.</p>
+
+            <div class="badges">
+                <a href="https://www.npmjs.com/package/tesht.js" target="_blank" rel="noopener">
+                    <img src="https://img.shields.io/npm/v/tesht.js.svg?style=flat-square" alt="npm version">
+                </a>
+                <img src="https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square" alt="MIT License">
+                <img src="https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg?style=flat-square"
+                    alt="Node.js 18+">
+            </div>
+        </header>
+
+        <section class="install">
+            <code>npm install tesht.js --save-dev</code>
+        </section>
+
+        <section class="features">
+            <h2>Features</h2>
+            <div class="feature-list">
+                <div class="feature-item"><span>⚡️ Instant Startup</span><span class="desc">Boots in ~50ms</span></div>
+                <div class="feature-item"><span>🛠️ Zero Config</span><span class="desc">No setup required</span></div>
+                <div class="feature-item"><span>📦 Lightweight</span><span class="desc">Zero dependencies</span></div>
+                <div class="feature-item"><span>🧠 Async First</span><span class="desc">async/await support</span></div>
+                <div class="feature-item"><span>🔁 Watch Mode</span><span class="desc">Auto-rerun on changes</span>
+                </div>
+                <div class="feature-item"><span>🎯 Focused Testing</span><span class="desc">.only() and .skip()</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="example">
+            <h2>Quick Start</h2>
+            <pre><code><span class="keyword">import</span> { test, expect } <span class="keyword">from</span> <span class="string">'tesht.js'</span>;
+
+<span class="function">test</span>(<span class="string">'basic arithmetic'</span>, () => {
+    <span class="function">expect</span>(<span class="number">1</span> + <span class="number">1</span>).<span class="method">toBe</span>(<span class="number">2</span>);
+});
+
+<span class="function">test</span>(<span class="string">'async operations'</span>, <span class="keyword">async</span> () => {
+    <span class="keyword">const</span> result = <span class="keyword">await</span> Promise.<span class="method">resolve</span>(<span class="string">'success'</span>);
+    <span class="function">expect</span>(result).<span class="method">toBe</span>(<span class="string">'success'</span>);
+});</code></pre>
+            <p class="run-hint">Run with: <code>npx tesht</code></p>
+        </section>
+
+        <section class="cli">
+            <h2>CLI</h2>
+            <div class="cli-commands">
+                <div class="cmd"><code>npx tesht</code><span>Run all tests</span></div>
+                <div class="cmd"><code>npx tesht src/</code><span>Run tests in directory</span></div>
+                <div class="cmd"><code>npx tesht --watch</code><span>Watch mode</span></div>
+                <div class="cmd"><code>npx tesht --all</code><span>Disable fail-fast</span></div>
+            </div>
+        </section>
+
+        <section class="matchers">
+            <h2>Matchers</h2>
+            <div class="matcher-grid">
+                <code>.toBe(expected)</code>
+                <code>.toEqual(expected)</code>
+                <code>.toBeTruthy()</code>
+                <code>.toBeFalsy()</code>
+                <code>.toBeNull()</code>
+                <code>.toBeUndefined()</code>
+                <code>.toContain(item)</code>
+                <code>.toHaveLength(n)</code>
+                <code>.toBeGreaterThan(n)</code>
+                <code>.toBeLessThan(n)</code>
+                <code>.toMatch(regex)</code>
+                <code>.toThrow(msg?)</code>
+            </div>
+        </section>
+
+        <footer>
+            <div class="links">
+                <a href="https://www.npmjs.com/package/tesht.js" target="_blank" rel="noopener">npm</a>
+                <a href="https://github.com/neeer4j/tesht" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <p>MIT License © 2026 — Made by <a href="https://github.com/neeer4j" target="_blank"
+                    rel="noopener">neeer4j</a></p>
+        </footer>
+    </div>
+</body>
+
+</html>
