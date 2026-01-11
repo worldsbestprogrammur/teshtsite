@@ -52,7 +52,14 @@
 
         <section class="example">
             <h2>Quick Start</h2>
-            <pre><code><span class="keyword">import</span> { test, expect } <span class="keyword">from</span> <span class="string">'tesht.js'</span>;
+            <div class="code-window">
+                <div class="window-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="title">math.test.js</span>
+                </div>
+                <pre><code><span class="keyword">import</span> { test, expect } <span class="keyword">from</span> <span class="string">'tesht.js'</span>;
 
 <span class="function">test</span>(<span class="string">'basic arithmetic'</span>, () => {
     <span class="function">expect</span>(<span class="number">1</span> + <span class="number">1</span>).<span class="method">toBe</span>(<span class="number">2</span>);
@@ -62,6 +69,7 @@
     <span class="keyword">const</span> result = <span class="keyword">await</span> Promise.<span class="method">resolve</span>(<span class="string">'success'</span>);
     <span class="function">expect</span>(result).<span class="method">toBe</span>(<span class="string">'success'</span>);
 });</code></pre>
+            </div>
             <p class="run-hint">Run with: <code>npx tesht</code></p>
         </section>
 
